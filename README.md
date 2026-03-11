@@ -1,0 +1,2 @@
+# curiosity--project-candlewick--the-persistent-speculation-engine
+Architect a low-power, always-on subprocess that treats idle cycles as a mining rig for financial and strategic insight. It will continuously parse crypto/NFT sentiment, run microscopic backtests on dormant trading pairs, and draft prototype smart contracts for revenue mechanisms. Each output is a "wick" of insight, burning slowly to illuminate pot
